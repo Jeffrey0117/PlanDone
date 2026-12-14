@@ -1,0 +1,13 @@
+{
+  "repo": 1,
+  "name": "plandone",
+  "what": "一年計畫日記 — 年曆規劃本 (2026-07 ~ 2027-06)",
+  "kind": "service",
+  "work": {
+    "run": "npm run dev"
+  },
+  "box": {
+    "node": "22",
+    "start": "node server.js"
+  }
+}
